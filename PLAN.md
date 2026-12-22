@@ -1,0 +1,11 @@
+# PLAN.md (Larpathon 6hr | Jio Pro Split)
+- Kickoff: 11:45 AM | Vertical Slice: 2:30 PM | Freeze: 4:00 PM | Verify: 4:55 PM | Submit: 5:45 PM
+- Tool Routing:
+  - Architect (`gemini.google.com` -> Gemini 4 Neon): PS breakdown, core loop, JSON schema, tricky bugs
+  - Executor (Antigravity -> Gemini Helium / Hydrogen Med + Unlimited Tab): UI, patching, wiring
+  - Overflow backup: Gemini CLI / OpenCode or Aider (with OPENROUTER_API_KEY / GROQ_API_KEY)
+- Core Loop (30s "one more try"):
+- Places (2-3) & Modes (2+ incl. daily/endless):
+- AI Role (heart of game, not quiz/chat):
+- AI Fallback Chain: Groq -> Gemini / OpenRouter -> Local deterministic fallback
+- Visual Direction (`design.md` source):
